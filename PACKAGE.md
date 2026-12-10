@@ -26,4 +26,4 @@ This project offers the following packages:
   Provides low-level bindings for in-memory interoperation with the TERA client.
 
 For more information, please visit the
-[project home page](https://docs.vezel.dev/novadrop).
+[project home page](https://vezel.gitbook.io/novadrop).

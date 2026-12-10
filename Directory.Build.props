@@ -23,7 +23,7 @@
         <PackRelease>false</PackRelease>
         <PackageIcon>novadrop.png</PackageIcon>
         <PackageLicenseExpression>0BSD</PackageLicenseExpression>
-        <PackageProjectUrl>https://docs.vezel.dev/novadrop</PackageProjectUrl>
+        <PackageProjectUrl>https://vezel.gitbook.io/novadrop</PackageProjectUrl>
         <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
         <PublishRelease>false</PublishRelease>
         <RepositoryUrl>https://github.com/vezel-dev/novadrop.git</RepositoryUrl>

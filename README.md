@@ -20,7 +20,6 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/vezel-dev/novadrop/build.yml?branch=master)](https://github.com/vezel-dev/novadrop/actions/workflows/build.yml)
 [![Discussions](https://img.shields.io/github/discussions/vezel-dev/novadrop?color=teal)](https://github.com/vezel-dev/novadrop/discussions)
 [![Discord](https://img.shields.io/badge/discord-chat-7289da?logo=discord)](https://discord.gg/wtzCfaX2Nj)
-[![Zulip](https://img.shields.io/badge/zulip-chat-394069?logo=zulip)](https://vezel.zulipchat.com)
 
 </div>
 
@@ -74,7 +73,7 @@ install it globally, also pass `-g`.
 To install a library package, run `dotnet add package <name>`.
 
 For more information, please visit the
-[project home page](https://docs.vezel.dev/novadrop).
+[project home page](https://vezel.gitbook.io/novadrop).
 
 ## Building
 
